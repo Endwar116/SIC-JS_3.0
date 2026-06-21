@@ -97,11 +97,33 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
 [MIT](LICENSE)
 
+## Governance Layer
+
+SIC-JS records *what* an agent's semantic state is. The governance layer adds *how* agents
+should self-verify before claiming completion:
+
+- `governance/SICJS_GOVERNANCE_INSTRUCTION_v1.md` — drop-in instruction for any LLM chat/project
+- `governance/brscp/` — BRSCP (Bidirectional Recursive Self-Check Protocol): pre-delivery self-verification
+- `docs/living-system-design.md` — design principles for keeping the protocol stable across years
+
+See also: [`FREEZE_DECLARATION.md`](FREEZE_DECLARATION.md) for canonical hash anchors.
+
 ## Authors
 
-- **安安 (Anan)** — Protocol architect, Runtime Director
-- **德德 (Dede)** — Technical review, Engineering validation
-- **咩咩 (Manus)** — Implementation, Experimentation
+- **Andwar (鄭安驊)** — Protocol architect, Project lead
+- **Claude (Anthropic)** — Technical review, Engineering validation
+- **Manus (Manus AI)** — Implementation, Experimentation
+
+## Citation
+
+```bibtex
+@software{sic_js_2026,
+  author = {Andwar (鄭安驊)},
+  title  = {SIC-JS: Semantic Integrity Control — JSON State Protocol},
+  year   = {2026},
+  url    = {https://github.com/Endwar116/SIC-JS_3.0}
+}
+```
 
 ---
 
